@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+/* Self-hosted fonts (SIL OFL 1.1, see src/assets/fonts/OFL.txt). Latin subset, variable weight. */
+@font-face {
+  font-family: "Fraunces";
+  src: url("./assets/fonts/fraunces-latin-wght-normal.woff2") format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("./assets/fonts/source-sans-3-latin-wght-normal.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Source Sans 3";
+  src: url("./assets/fonts/source-sans-3-latin-wght-italic.woff2") format("woff2");
+  font-weight: 200 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+@theme {
+  --font-sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+  --font-display: "Fraunces", "Times New Roman", serif;
+
+  /* EGS navy + orange on warm field-manual paper. */
+  --color-paper: #efe9df;
+  --color-cream: #f8f4ec;
+  --color-sand: #e9e0d0;
+  --color-ink: #16202f;
+  --color-navy: #0a1f44;
+  --color-navy-dark: #061430;
+  --color-orange: #e8820c;
+  --color-orange-dark: #c96d05;
+  --color-orange-ink: #a2560a;
+  --color-line: #d8cfbf;
+  --color-muted: #5b6270;
+
+  --color-background: var(--color-paper);
+  --color-surface: var(--color-cream);
+  --color-surface-2: var(--color-sand);
+  --color-foreground: var(--color-ink);
+  --color-muted-foreground: var(--color-muted);
+  --color-border: var(--color-line);
+  --color-primary: var(--color-navy);
+  --color-primary-foreground: #f8f4ec;
+  --color-secondary: var(--color-sand);
+  --color-secondary-foreground: var(--color-ink);
+  --color-accent: var(--color-orange);
+  --color-accent-foreground: var(--color-navy);
+  --color-ring: var(--color-orange);
+  --color-ok: #25643d;
+  --color-ok-bg: #e5f3ea;
+  --color-warn: #8a5a00;
+  --color-warn-bg: #fbf0d9;
+  --color-danger: #b3261e;
+  --color-danger-bg: #fbe5e2;
+
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --shadow-card: 0 0 0 1px #0a1f4410, 0 1px 2px -1px #0a1f4412, 0 8px 24px -12px #0a1f4422;
+}
+
+@layer base {
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    background: var(--color-background);
+    color: var(--color-foreground);
+  }
+  body {
+    font-family: var(--font-sans);
+    min-height: 100dvh;
+  }
+  h1,
+  h2,
+  h3 {
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  button:not(:disabled),
+  [role="button"]:not(:disabled),
+  summary {
+    cursor: pointer;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+@media print {
+  @page {
+    margin: 0.5in;
+  }
+  html,
+  body {
+    background: #ffffff !important;
+    color: #111827 !important;
+  }
+}

@@ -1,0 +1,126 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+@font-face{font-family:F;src:url(../../src/assets/fonts/fraunces-latin-wght-normal.woff2)}
+@font-face{font-family:S;src:url(../../src/assets/fonts/source-sans-3-latin-wght-normal.woff2)}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  width: 1200px;
+  height: 630px;
+  background: radial-gradient(circle at 85% 20%, #15346e 0%, #0a1f44 58%, #071633 100%);
+  color: #f8f4ec;
+  font-family: S, system-ui, sans-serif;
+  display: flex;
+  align-items: center;
+  gap: 64px;
+  padding: 0 84px;
+  position: relative;
+  overflow: hidden;
+}
+.bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 10px;
+  background: linear-gradient(90deg, #e8820c 0%, #f5a642 60%, #e8820c 100%);
+}
+.badge {
+  width: 310px;
+  height: 310px;
+  flex: none;
+  border-radius: 56px;
+  background: #102a5c;
+  border: 4px solid #24478a;
+  box-shadow: 0 24px 56px rgba(0, 0, 0, 0.4);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.kicker {
+  color: #e8820c;
+  font-weight: 700;
+  font-size: 24px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  margin-bottom: 14px;
+}
+h1 {
+  font-family: F, Georgia, serif;
+  font-size: 68px;
+  line-height: 1.04;
+  margin: 0 0 18px;
+  font-weight: 600;
+  color: #f8f4ec;
+}
+h1 .mark {
+  display: block;
+  font-size: 82px;
+  margin-bottom: 4px;
+}
+h1 sub {
+  color: #e8820c;
+  font-size: 0.6em;
+  vertical-align: -0.14em;
+  font-weight: 700;
+}
+.sub {
+  font-size: 30px;
+  margin: 0;
+  color: #f8f4ecd8;
+  font-weight: 500;
+}
+.pills {
+  display: flex;
+  gap: 14px;
+  margin-top: 28px;
+}
+.pill {
+  font-size: 23px;
+  font-weight: 700;
+  padding: 10px 24px;
+  border-radius: 12px;
+  background: #13306a;
+  border: 2px solid #2b5096;
+  color: #f8f4ec;
+}
+.pill.accent {
+  background: #e8820c;
+  border-color: #e8820c;
+  color: #0a1f44;
+}
+.footer {
+  position: absolute;
+  bottom: 30px;
+  left: 84px;
+  font-size: 22px;
+  color: #f8f4ec99;
+}
+</style>
+</head>
+<body>
+  <div class="bar"></div>
+  <div class="badge">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="268" height="268" fill="none">
+      <path d="M40 15.5c3.2-1.8 7-1.6 10.2.3" stroke="#e8820c" stroke-width="2.2" stroke-linecap="round" opacity="0.9"/>
+      <path d="M43 20.5c2.8-1.4 6-1.2 8.5.4" stroke="#f8f4ec" stroke-width="1.8" stroke-linecap="round" opacity="0.45"/>
+      <circle cx="25.5" cy="31" r="14.5" stroke="#f8f4ec" stroke-width="6.5"/>
+      <path d="M41.2 38.2c0-3.4 2.7-5.7 6.5-5.7 3.7 0 6.2 2.1 6.2 5.2 0 2.3-1.2 4.1-3.8 6.1l-4.2 3.2h8.4v4H39.8v-3.5l7.2-5.6c1.7-1.3 2.4-2.4 2.4-3.7 0-1.3-1-2.1-2.4-2.1-1.5 0-2.5.9-2.7 2.4h-3.1v-.3Z" fill="#e8820c"/>
+    </svg>
+  </div>
+  <div>
+    <div class="kicker">Essential Gas Services</div>
+    <h1><span class="mark">O<sub>2</sub></span>All about the air</h1>
+    <p class="sub">Combustion, Makeup &amp; Ducts</p>
+    <div class="pills">
+      <span class="pill accent">Gas</span>
+      <span class="pill">NC Makeup</span>
+      <span class="pill">Ducts</span>
+    </div>
+  </div>
+  <div class="footer">essentialgasservices.com &middot; (910) 300-6208 &middot; Burgaw, NC</div>
+</body>
+</html>

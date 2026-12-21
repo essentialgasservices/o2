@@ -1,0 +1,13 @@
+// Cloudflare Workers static-assets deploy. The build step runs inside `npx wrangler deploy`,
+// so Cloudflare's Git integration works even when the dashboard build command is empty.
+{
+  "name": "o2",
+  "compatibility_date": "2026-10-01",
+  "build": {
+    "command": "npm run build"
+  },
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "single-page-application"
+  }
+}
